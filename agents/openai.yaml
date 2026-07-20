@@ -1,0 +1,4 @@
+interface:
+  display_name: "Get Up to Speed in 10 Hours"
+  short_description: "Build working knowledge of a new field in 10 hours"
+  default_prompt: "Use $get-up-to-speed-in-10-hours to help me enter a new field through a structured 10-hour learning sprint."
